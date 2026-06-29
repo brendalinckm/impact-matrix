@@ -7,7 +7,8 @@
     "build": "vite build",
     "dev": "vite",
     "server": "node server.js",
-    "start": "npm run build --registry https://registry.npmjs.org && node server.js"
+    "start": "npm run build --registry https://registry.npmjs.org && node server.js",
+    "glitch-start": "npm run build --registry https://registry.npmjs.org && node server.js"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",

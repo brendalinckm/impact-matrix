@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = process.env.NODE_ENV === 'production' ? '/data' : __dirname;
+const DATA_DIR = process.env.RENDER ? '/data' : __dirname;
 const DATA_FILE = join(DATA_DIR, 'data.json');
 
 const app = express();
